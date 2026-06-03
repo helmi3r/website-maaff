@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    background:white;
+    width:90%;
+    max-width:600px;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+    color:#444;
+}
+
+button{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+#pesan{
+    display:none;
+    margin-top:20px;
+    animation:fade 1s;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Maafin Aku Ya ❤️</h1>
+
+    <button onclick="tampilPesan()">Buka Pesan</button>
+
+    <div id="pesan">
+        <p>
+            Hai Sayang,<br><br>
+
+            Aku tahu mungkin aku sudah membuat kamu kecewa,
+            dan aku benar-benar minta maaf atas semua kesalahanku.
+            Aku tidak bermaksud menyakiti perasaanmu, tetapi aku sadar
+            bahwa tindakanku telah membuatmu sedih.<br><br>
+
+            Terima kasih karena selalu hadir dan bersabar menghadapi aku.
+            Aku menghargai semua perhatian, kasih sayang, dan waktu yang
+            sudah kamu berikan untukku.<br><br>
+
+            Aku tidak bisa mengubah apa yang sudah terjadi,
+            tetapi aku berjanji akan berusaha menjadi pribadi yang lebih baik.
+            Semoga kamu bisa memaafkan aku dan memberi kesempatan untuk
+            memperbaiki semuanya.<br><br>
+
+            Aku sayang kamu ❤️
+        </p>
+    </div>
+</div>
+
+<script>
+function tampilPesan(){
+    document.getElementById("pesan").style.display="block";
+}
+</script>
+
+</body>
+</html>
